@@ -15,7 +15,7 @@ of the correct size.
 If the division can be shot at the distance, but the target can not be printed
 on the selected paper size, it tells you that. 
 
-I have hooked this up to a web form that can generates the 2025 size targets
+I have hooked this up to a web form that can generates the 2027 size targets
 at [https://obtuse.com/cfc/](https://obtuse.com/cfc/), which lets you pick
 the parameters on the form and make any officially shootable target.
 

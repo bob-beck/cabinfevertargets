@@ -192,7 +192,7 @@ sub official_diameter($$$)
 }
 
 #####
-# Return the 2026 target radius in points.
+# Return the 2027 target radius in points.
 sub official_radius($$$)
 {
     my ($division, $distance, $units) = @_;
@@ -263,6 +263,8 @@ sub makeCFCtarget($$$$) {
     my ($x1, $y1, $x2, $y2) = $page->boundaries('media');
 
 
+    # XXX This is the 2026 form. Update this, and the link in form.html,
+    # when there is a 2027 one.
     my $score_url = "https://docs.google.com/forms/d/e/1FAIpQLSeZpvxSsx_lCsZM6xeVezNjxFefWq-RGFchFPmxJdkSo6mXFQ/viewform";
     my $rules_url = "https://riflechair.com/viewer/CFC/RULES.pdf";
 
